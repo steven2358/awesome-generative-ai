@@ -156,6 +156,7 @@ Before submitting your suggestions, please review the [Contribution Guidelines](
 - [TabGAN](https://github.com/Diyago/Tabular-data-generation) - A Python library for generating synthetic tabular data with GANs, diffusion models, and language models. #opensource
 - [AKF](https://github.com/HMAKT99/AKF) - A file format for embedding trust scores, source provenance, and compliance metadata in AI-generated content. #opensource
 - [Ailoy](https://ailoy.co) - Agent SDK for Python, Node.js and Rust that gives every agent its own Linux microVM to install software, run code and keep files. [#opensource](https://github.com/brekkylab/ailoy)
+- [Mudroom](https://github.com/Kernel-Hunter/mudroom) - Runs coding agents such as Claude Code, Codex and Gemini CLI in a Linux micro-VM on a copy of your project, with network access limited to an allowlist, then shows the changes as a diff so you apply only what you want. #opensource
 
 ### Playgrounds
 
