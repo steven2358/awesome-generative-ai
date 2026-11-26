@@ -246,6 +246,8 @@ Contributions to this list are welcome. Before submitting your suggestions, plea
 - [fal](https://fal.ai/) - A developer platform for accessing and deploying image, video, audio, and 3D generation models.
 - [REA (Reverse Engineer Anything)](https://rea.tools/) - Connects coding agents to reverse-engineering tools through MCP to analyze binaries, applications, and runtime behavior. [#opensource](https://github.com/morluto/rea)
 
+- [AgentHUD](https://github.com/IAMMARBIT/AgentHUD) - Game-style HUD overlay for AI agent observability. Live animated cards per agent showing tool calls, tokens, cost, latency, success rate, and a sparkline. Drop-in adapters for LangChain, OpenAI Agents SDK, Claude Agent SDK, CrewAI, and AutoGen. 14 polished skins + community skin marketplace. [#opensource](https://github.com/IAMMARBIT/AgentHUD)
+
 ### Playgrounds
 
 - [OpenAI Playground](https://platform.openai.com/playground) - Explore resources, tutorials, API docs, and dynamic examples.
