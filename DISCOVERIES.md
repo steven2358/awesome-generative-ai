@@ -156,6 +156,8 @@ Before submitting your suggestions, please review the [Contribution Guidelines](
 - [TabGAN](https://github.com/Diyago/Tabular-data-generation) - A Python library for generating synthetic tabular data with GANs, diffusion models, and language models. #opensource
 - [AKF](https://github.com/HMAKT99/AKF) - A file format for embedding trust scores, source provenance, and compliance metadata in AI-generated content. #opensource
 
+- [BeatBrowser](https://github.com/BeatAPI/BeatBrowser) - A Chrome extension and local MCP bridge that lets compatible agents use existing signed-in browser sessions, with background task windows, pause and human takeover. #opensource
+
 ### Playgrounds
 
 ### Local LLM Deployment
