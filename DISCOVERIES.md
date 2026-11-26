@@ -156,6 +156,8 @@ Before submitting your suggestions, please review the [Contribution Guidelines](
 - [TabGAN](https://github.com/Diyago/Tabular-data-generation) - A Python library for generating synthetic tabular data with GANs, diffusion models, and language models. #opensource
 - [AKF](https://github.com/HMAKT99/AKF) - A file format for embedding trust scores, source provenance, and compliance metadata in AI-generated content. #opensource
 
+- [System One API](https://system-one.dev/en/api) - Unified API and open-source SDK (@system-one-ai/core) to call multiple AI model providers without vendor lock-in.
+
 ### Playgrounds
 
 ### Local LLM Deployment
@@ -211,6 +213,8 @@ Before submitting your suggestions, please review the [Contribution Guidelines](
 - [PhotoMentor](https://photomentor.pro) - An AI tool for analyzing photos and providing composition and lighting feedback.
 - [AI Hairstyle Fit](https://aihairstylefit.com/) - A tool for previewing haircuts on a front-facing photo, with before/after comparison and a barber card with cutting notes.
 - [Lupa AI](https://lupa.art/) - A platform for generating, editing, and upscaling images and videos.
+
+- [artgen](https://artgen.net/en/tools/image-to-pixel-art) - Free browser photo-to-pixel-art converter with block size, palettes, and optional dithering; also ASCII and other deterministic photo effects.
 
 ### Graphic design
 
