@@ -242,6 +242,7 @@ Before submitting your suggestions, please review the [Contribution Guidelines](
 - [Obsidian Engine](https://github.com/harshithkantamneni/obsidian-engine) - A 13-stage pipeline for generating YouTube documentary videos from a topic. #opensource
 
 ### Avatars
+- [UGCFast](https://ugcfast.ai/) - Generate UGC video ads with 300+ AI actors across 35+ languages for TikTok, Instagram Reels, and Meta ads.
 
 ### Animation
 
