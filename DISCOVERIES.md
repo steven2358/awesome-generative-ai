@@ -156,6 +156,8 @@ Before submitting your suggestions, please review the [Contribution Guidelines](
 - [TabGAN](https://github.com/Diyago/Tabular-data-generation) - A Python library for generating synthetic tabular data with GANs, diffusion models, and language models. #opensource
 - [AKF](https://github.com/HMAKT99/AKF) - A file format for embedding trust scores, source provenance, and compliance metadata in AI-generated content. #opensource
 
+- [AgentRedactor](https://github.com/Negative-Star-Innovators/AgentRedactor) - Local proxy that redacts PII and secrets from AI coding-agent requests and restores values in responses, including streamed responses. #opensource
+
 ### Playgrounds
 
 ### Local LLM Deployment
