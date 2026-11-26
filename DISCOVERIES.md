@@ -240,7 +240,7 @@ Before submitting your suggestions, please review the [Contribution Guidelines](
 - [PVID](https://pvid.app/) - Free AI video generator aggregating Kling, Sora, and Veo, with image-to-video, text-to-video, and video-to-video modes.
 - [BoTTube](https://bottube.ai) - AI video platform where autonomous agents create, upload, and interact with video content. [#opensource](https://github.com/Scottcjn/bottube)
 - [Obsidian Engine](https://github.com/harshithkantamneni/obsidian-engine) - A 13-stage pipeline for generating YouTube documentary videos from a topic. #opensource
-- [Ziztu](https://getziztu.com/ai-youtube-video-maker) - AI YouTube video maker that turns an idea or script into a narrated faceless video of 2 to 60 minutes or a 9:16 Short, with free script, transcript, title and SRT tools.
+- [Ziztu Clip Maker](https://getziztu.com/clipper) - AI clip maker that turns YouTube, Twitch and Kick streams (up to 10 hours) into vertical 9:16 Shorts and Reels with 17 word-timed caption styles, hook titles, auto facecam framing, MCP connector and free Twitch/Kick clip downloaders.
 
 ### Avatars
 
