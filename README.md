@@ -447,6 +447,8 @@ Contributions to this list are welcome. Before submitting your suggestions, plea
 - [Selfies with Sama](https://selfies-with-sama.vost.ai) - Grab a picture with a real-life billionaire!
 - [Pangram](https://www.pangram.com/) - Detects AI-generated and AI-assisted text through a web interface, browser extension, and API.
 
+- [StoryRoute](https://storyroute.netlify.app/) - AI-powered GPS audio tour guide that generates personalized, location-based stories and narrations as you explore cities and landmarks.
+
 ## Learning resources
 
 - [Learn Prompting](https://learnprompting.org/) - A free, open source course on communicating with artificial intelligence.
