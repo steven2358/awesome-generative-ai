@@ -212,6 +212,8 @@ Before submitting your suggestions, please review the [Contribution Guidelines](
 - [AI Hairstyle Fit](https://aihairstylefit.com/) - A tool for previewing haircuts on a front-facing photo, with before/after comparison and a barber card with cutting notes.
 - [Lupa AI](https://lupa.art/) - A platform for generating, editing, and upscaling images and videos.
 
+- [GPT Image 2](https://gptimage2.asia/) - Generate and edit AI images for marketing, ecommerce, social media, and branded content.
+
 ### Graphic design
 
 - [Framer AI](https://www.framer.com/ai/) - Enhance your website using Framer's AI-powered tools.
