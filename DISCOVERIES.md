@@ -211,6 +211,7 @@ Before submitting your suggestions, please review the [Contribution Guidelines](
 - [PhotoMentor](https://photomentor.pro) - An AI tool for analyzing photos and providing composition and lighting feedback.
 - [AI Hairstyle Fit](https://aihairstylefit.com/) - A tool for previewing haircuts on a front-facing photo, with before/after comparison and a barber card with cutting notes.
 - [Lupa AI](https://lupa.art/) - A platform for generating, editing, and upscaling images and videos.
+- [Collager.ai](https://collager.ai/) - An AI collage maker and photo mosaic generator that builds a portrait out of hundreds of your own photos, or a photo collage shaped as a heart, a number or a word, with an MCP server and API for AI agents.
 
 ### Graphic design
 
