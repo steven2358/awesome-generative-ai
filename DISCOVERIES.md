@@ -239,7 +239,7 @@ Before submitting your suggestions, please review the [Contribution Guidelines](
 - [PVID](https://pvid.app/) - Free AI video generator aggregating Kling, Sora, and Veo, with image-to-video, text-to-video, and video-to-video modes.
 - [BoTTube](https://bottube.ai) - AI video platform where autonomous agents create, upload, and interact with video content. [#opensource](https://github.com/Scottcjn/bottube)
 - [Obsidian Engine](https://github.com/harshithkantamneni/obsidian-engine) - A 13-stage pipeline for generating YouTube documentary videos from a topic. #opensource
-- [Revana](https://revana.si/) - One API key for video, image, music and chat models such as Seedance, Veo 3.1, Kling, Wan and Nano Banana, with its own MCP server. Pay per generation on prepaid credits, no subscription, and failed generations are refunded automatically.
+- [Revana](https://revana.si/) - One API key for video, image, music and chat models such as Seedance, Veo 3.1, Kling, Wan and Nano Banana, with its own MCP server. Pay per generation on prepaid credits, no subscription, and failed generations are refunded automatically. Agent skills: `npx skills add https://revana.si`.
 - [make.ad](https://www.make.ad/) - An AI studio that turns a one-paragraph brief into a finished vertical video ad, with an approval step at each stage.
 
 ### Avatars
