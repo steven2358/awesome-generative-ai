@@ -85,7 +85,7 @@ Before submitting your suggestions, please review the [Contribution Guidelines](
 - [SageCollab](https://sagecollab.com/) - SageCollab brings team collaboration features to generative AI.
 - [Worksheets.ai](https://www.worksheets.ai/) - Generate educational worksheets and lesson plans with AI.
 - [Recall](https://www.recall.it/) - A self-organizing knowledge base, where you can summarize and chat with any online content.
-- [Flowmingo](https://flowmingo.ai/?utm_source=dir26-awesomegenerativeai) - A powerful AI hiring platform with a Free Forever Plan, built for BPOs, recruitment agencies, staffing firms and high-volume hiring teams
+- [Flowmingo](https://flowmingo.ai/?utm_source=dir26-awesomegenerativeai) - A free yet powerful AI interviews & ATS with a Free Forever Plan, built for BPOs, recruitment agencies, staffing firms and high-volume hiring teams
 
 ### Meeting assistants
 - [Goelo](https://www.goelo.com/) - Goelo helps sales teams automatically fill their CRM by recording meetings to create summaries and generate a knowledge base.
