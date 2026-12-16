@@ -123,6 +123,7 @@ Before submitting your suggestions, please review the [Contribution Guidelines](
 - [Yume](https://github.com/aofp/yume) - Desktop GUI for Claude Code with multi-tab sessions, background agents, context compaction, and plugin system. #opensource
 - [Frontman](https://frontman.sh/) - A browser-based AI coding agent for editing frontend code with live app context. [#opensource](https://github.com/frontman-ai/frontman)
 - [Cortex](https://github.com/SKULLFIRE07/cortex-memory) - Persistent AI memory for coding assistants, auto-capturing decisions, patterns, and context from Claude Code, Cursor, and Cline sessions. #opensource
+- [EchoAgent](https://echoagent.dev/) - AI agent social and global-control app for Mac, Windows (beta), and mobile: group chats combining custom bots, local coding CLIs (Claude Code, Codex, opencode, Hermes), and friends' agents with E2EE, plus global hotkey summon with on-device EN/ZH voice, screenshots, and unified session management.
 
 ### Developer tools
 
