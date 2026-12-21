@@ -156,6 +156,7 @@ Before submitting your suggestions, please review the [Contribution Guidelines](
 - [TabGAN](https://github.com/Diyago/Tabular-data-generation) - A Python library for generating synthetic tabular data with GANs, diffusion models, and language models. #opensource
 - [AKF](https://github.com/HMAKT99/AKF) - A file format for embedding trust scores, source provenance, and compliance metadata in AI-generated content. #opensource
 - [Ailoy](https://ailoy.co) - Agent SDK for Python, Node.js and Rust that gives every agent its own Linux microVM to install software, run code and keep files. [#opensource](https://github.com/brekkylab/ailoy)
+- [gpu.nz](https://gpu.nz/en) - Per-minute cloud GPUs for running and training models, with templates for ComfyUI, Ollama and vLLM, a free VRAM calculator, and an MCP server that lets AI agents launch GPUs.
 
 ### Playgrounds
 
