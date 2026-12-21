@@ -156,6 +156,7 @@ Before submitting your suggestions, please review the [Contribution Guidelines](
 - [TabGAN](https://github.com/Diyago/Tabular-data-generation) - A Python library for generating synthetic tabular data with GANs, diffusion models, and language models. #opensource
 - [AKF](https://github.com/HMAKT99/AKF) - A file format for embedding trust scores, source provenance, and compliance metadata in AI-generated content. #opensource
 - [Ailoy](https://ailoy.co) - Agent SDK for Python, Node.js and Rust that gives every agent its own Linux microVM to install software, run code and keep files. [#opensource](https://github.com/brekkylab/ailoy)
+- [SmartBench](https://github.com/xianyu-sheng/SmartBench) - Evidence-constrained code audit CLI where deterministic static analysis owns the source facts and LLM hypotheses must be validated against the code before they become findings. #opensource
 
 ### Playgrounds
 
