@@ -157,6 +157,8 @@ Before submitting your suggestions, please review the [Contribution Guidelines](
 - [AKF](https://github.com/HMAKT99/AKF) - A file format for embedding trust scores, source provenance, and compliance metadata in AI-generated content. #opensource
 - [Ailoy](https://ailoy.co) - Agent SDK for Python, Node.js and Rust that gives every agent its own Linux microVM to install software, run code and keep files. [#opensource](https://github.com/brekkylab/ailoy)
 
+- [NovaSynth](https://noveum.ai/en/novasynth) - Automated voice agent testing over phone or LiveKit with configurable AI callers, batch calls, recordings, transcripts, and regression evaluations.
+
 ### Playgrounds
 
 ### Local LLM Deployment
