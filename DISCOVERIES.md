@@ -156,6 +156,7 @@ Before submitting your suggestions, please review the [Contribution Guidelines](
 - [TabGAN](https://github.com/Diyago/Tabular-data-generation) - A Python library for generating synthetic tabular data with GANs, diffusion models, and language models. #opensource
 - [AKF](https://github.com/HMAKT99/AKF) - A file format for embedding trust scores, source provenance, and compliance metadata in AI-generated content. #opensource
 - [Ailoy](https://ailoy.co) - Agent SDK for Python, Node.js and Rust that gives every agent its own Linux microVM to install software, run code and keep files. [#opensource](https://github.com/brekkylab/ailoy)
+- [MCP Guard](https://github.com/courtzide-ai/mcp-guard) - Policy guard for MCP servers enforcing Agent Control Room rules and cryptographic grant JWTs before tools execute. #opensource
 
 ### Playgrounds
 
