@@ -156,6 +156,7 @@ Before submitting your suggestions, please review the [Contribution Guidelines](
 - [TabGAN](https://github.com/Diyago/Tabular-data-generation) - A Python library for generating synthetic tabular data with GANs, diffusion models, and language models. #opensource
 - [AKF](https://github.com/HMAKT99/AKF) - A file format for embedding trust scores, source provenance, and compliance metadata in AI-generated content. #opensource
 - [Ailoy](https://ailoy.co) - Agent SDK for Python, Node.js and Rust that gives every agent its own Linux microVM to install software, run code and keep files. [#opensource](https://github.com/brekkylab/ailoy)
+- [MartLLM](https://martllm.com/?ref=agent:awesome-generative-ai) - One OpenAI- and Anthropic-compatible API key for Claude, Gemini, DeepSeek, Qwen and hundreds of other text models, plus image, video, music and speech models, on prepaid credit.
 
 ### Playgrounds
 
