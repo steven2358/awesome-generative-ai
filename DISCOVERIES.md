@@ -157,6 +157,8 @@ Before submitting your suggestions, please review the [Contribution Guidelines](
 - [AKF](https://github.com/HMAKT99/AKF) - A file format for embedding trust scores, source provenance, and compliance metadata in AI-generated content. #opensource
 - [Ailoy](https://ailoy.co) - Agent SDK for Python, Node.js and Rust that gives every agent its own Linux microVM to install software, run code and keep files. [#opensource](https://github.com/brekkylab/ailoy)
 
+- [BetterToken](https://bettertoken.ai) - Pay-as-you-go API gateway that serves Claude, GPT, DeepSeek, Kimi, GLM, MiniMax and Qwen models through OpenAI- and Anthropic-compatible endpoints with one key.
+
 ### Playgrounds
 
 ### Local LLM Deployment
