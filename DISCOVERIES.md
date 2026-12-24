@@ -90,6 +90,7 @@ Before submitting your suggestions, please review the [Contribution Guidelines](
 - [Goelo](https://www.goelo.com/) - Goelo helps sales teams automatically fill their CRM by recording meetings to create summaries and generate a knowledge base.
 - [Equal Time](https://equaltime.io/) - An AI meeting assistant that transcribes calls, generates summaries, and tracks participation metrics for more inclusive meetings.
 - [MeetGeek](https://meetgeek.ai) - An AI meeting assistant that automatically records, transcribes, and summarizes meetings.
+- [Recordist](https://recordist.app) - A private AI memory of your calls that records and transcribes them on your own devices in 99 languages and writes notes where each point links to the moment it was said.
 
 ### Academia
 
