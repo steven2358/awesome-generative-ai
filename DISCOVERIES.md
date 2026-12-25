@@ -212,6 +212,7 @@ Before submitting your suggestions, please review the [Contribution Guidelines](
 - [PhotoMentor](https://photomentor.pro) - An AI tool for analyzing photos and providing composition and lighting feedback.
 - [AI Hairstyle Fit](https://aihairstylefit.com/) - A tool for previewing haircuts on a front-facing photo, with before/after comparison and a barber card with cutting notes.
 - [Lupa AI](https://lupa.art/) - A platform for generating, editing, and upscaling images and videos.
+- [PixGT](https://pixgt.cn) - An AI product photography tool for e-commerce sellers, with clothing try-on, model swapping and scene generation from white-background product photos.
 
 ### Graphic design
 
