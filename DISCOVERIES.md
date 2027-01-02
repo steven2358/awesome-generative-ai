@@ -45,7 +45,7 @@ Before submitting your suggestions, please review the [Contribution Guidelines](
 ### Custom interfaces
 
 - [Atlas UI 3](https://github.com/sandialabs/atlas-ui-3) - Full-stack LLM chat interface with MCP tool integration, multi-provider support, RAG, and agentic workflows. #opensource
-- [Quock](https://github.com/matteocelani/quock) - An open-source iPhone client for Ollama Cloud, with streaming replies, file attachments, and on-device chat history. Requires an ollama.com account; model inference happens in the cloud. #opensource
+- [Quock](https://github.com/matteocelani/quock) - A privacy-first, open-source Ollama app for iPhone, iPad and Mac. Small models run on the device, offline and with no account, and Ollama Cloud is there for bigger ones. Chat history stays on the device. #opensource
 
 ### Search engines
 
